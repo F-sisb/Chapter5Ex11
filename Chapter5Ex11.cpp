@@ -48,6 +48,7 @@ int main()
         cout << "Invalid range\n";
         goto rate;
     }
+    
     poprate = poprate / 100.0;
 
     days:
@@ -62,7 +63,7 @@ int main()
     for (double d = 1; d <= days;)
     {
         pop = popstart * (pow((1.0 + poprate),d));
-        cout <<"Day " << d << ": " << setprecision<<(2)<< pop << "\n";
+        cout <<"Day " <<setprecision(2)<< d << ": " << pop << "\n";
         d += 1;
     }
 
